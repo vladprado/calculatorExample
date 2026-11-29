@@ -1,0 +1,39 @@
+:root {
+  --ink: #1d2922;
+  --muted: #78827a;
+  --line: #e8ece8;
+  --surface: #fff;
+  --green: #477a5e;
+  --green-dark: #35634a;
+  --green-wash: #eaf2ec;
+  --sans: 'Segoe UI', Arial, sans-serif;
+  --serif: Georgia, 'Times New Roman', serif;
+
+  font-family: var(--sans);
+  color: var(--ink);
+  background: #fbfcfa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: #dcebe0;
+}
