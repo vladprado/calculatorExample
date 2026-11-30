@@ -92,6 +92,7 @@ The UI is at `http://localhost:3000`; the API is also available directly at `htt
 ## Design decisions
 
 - Java is used as a backend stack with Spring Boot instead of the suggested Go because I applied for a Java position and felt it was more accurate to deliver it in the stack I am being evaluated.
+- React was paired with Vite for faster startups in single-page applications. 
 - A single operation-specific POST route keeps validation and error handling consistent across operations.
 - `BigDecimal` avoids binary floating-point surprises for decimal arithmetic. Division, square roots, percentages, and powers use `DECIMAL128` precision; powers are bounded to prevent unexpectedly large computations.
 - The frontend and API are independently testable. Vite proxies `/api` during development, while Nginx proxies it to the API container in Compose.
